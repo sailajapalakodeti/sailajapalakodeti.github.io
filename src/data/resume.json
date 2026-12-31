@@ -15,7 +15,14 @@
     {
       "company": "Geotab",
       "roles": [
-        { "title": "Lead Software Developer", "start": "2026-09", "bullets": [] },
+        {
+          "title": "Lead Software Developer",
+          "start": "2026-09",
+          "bullets": [
+            "Architect solutions for Hours of Service compliance teams, and design and develop features for the Geotab Drive and MyGeotab applications.",
+            "Build highly scalable, memory-efficient .NET applications using design patterns and sound design principles, with Kubernetes (GKE) on Google Cloud, Grafana and Superset for observability, and AI-assisted development with Claude Code and Gemini agents."
+          ]
+        },
         {
           "title": "Senior Software Developer",
           "location": "Oakville, Ontario, Canada",
@@ -100,16 +107,17 @@
     { "group": "Backend", "items": ["C#", ".NET Core", "Web API", "NServiceBus", "Message queues"] },
     { "group": "Front end", "items": ["React", "JavaScript"] },
     { "group": "Data", "items": ["SQL", "Redis", "BigQuery"] },
-    { "group": "Cloud", "items": ["AWS", "Docker"] },
-    { "group": "Monitoring", "items": ["Prometheus", "Grafana", "Sentry"] },
-    { "group": "Practices", "items": ["Architectural design", "AI agents", "Mentoring", "Agile Scrum"] }
+    { "group": "Cloud", "items": ["Google Cloud (GCP)", "Kubernetes (GKE)", "AWS", "Docker"] },
+    { "group": "Monitoring", "items": ["Prometheus", "Grafana", "Superset", "Sentry"] },
+    { "group": "AI", "items": ["AI agents", "Claude Code", "Gemini agents"] },
+    { "group": "Practices", "items": ["Architectural design", "Design patterns", "Mentoring", "Agile Scrum"] }
   ],
   "education": [
     { "school": "George Mason University", "award": "Master's, Computer Science", "years": "2009 - 2011" },
     { "school": "Jawaharlal Nehru Technological University", "award": "BTech, Electrical and Electronics Engineering", "years": "2001 - 2005" }
   ],
   "certifications": [
-    "Post Graduate Program in Artificial Intelligence and Machine Learning: Business Applications",
+    "Post Graduate Program in Artificial Intelligence and Machine Learning: Business Applications, The University of Texas at Austin",
     "Microsoft Certified Technology Specialist (MCTS)",
     "Microsoft 70-480: Programming in HTML5 with JavaScript and CSS3",
     "freeCodeCamp Full Stack Web Development Certification (2016 – 2017)"

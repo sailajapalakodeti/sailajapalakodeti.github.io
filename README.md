@@ -43,12 +43,12 @@ The Blog link, the RSS feed and "Latest posts" on Home appear with the first pub
 
 To connect a post and a video, set `relatedVideo` in the post **or** `relatedPost` in the video. One side is enough; both pages will link to each other. If one of them is a draft, no link appears until it is published.
 
-## Change the links to your newsletter or YouTube channel
+## Change the link to your YouTube channel
 
 Edit `src/data/links.json`, here or on GitHub. Each item appears in the menu, on Home and in the footer. To add one, put a comma after the last `}` and add:
 
 ```json
-{ "label": "YouTube", "title": "Channel name", "text": "What the channel covers.", "url": "https://www.youtube.com/@your-channel" }
+{ "label": "Short name", "title": "Full name", "text": "What it covers.", "url": "https://example.com/" }
 ```
 
 ## Update the resume
