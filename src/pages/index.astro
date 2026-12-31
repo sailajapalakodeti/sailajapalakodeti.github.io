@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getContent, formatDate } from '../lib/content';
+import { links } from '../lib/links';
 import { resume } from '../lib/resume';
 
 const { posts, videos } = await getContent();
@@ -12,7 +13,7 @@ const jsonLd = {
   jobTitle: current.roles[0].title,
   worksFor: { '@type': 'Organization', name: current.company },
   url: Astro.site?.href,
-  sameAs: [resume.linkedin, resume.github].filter(Boolean),
+  sameAs: [resume.linkedin, resume.github, ...links.map(({ url }) => url)].filter(Boolean),
 };
 ---
 <Base title={`${resume.name} | ${resume.headline}`} description={resume.intro} jsonLd={jsonLd}>
@@ -32,6 +33,21 @@ const jsonLd = {
       <h2>Career highlights</h2>
       <ul class="highlights">
         {resume.highlights.map(({ title, text }) => <li><h3>{title}</h3><p>{text}</p></li>)}
+      </ul>
+    </section>
+  )}
+
+  {links.length > 0 && (
+    <section>
+      <h2>Where I publish</h2>
+      <ul class="entries">
+        {links.map(({ label, title, text, url }) => (
+          <li>
+            <h3><a href={url}>{title}</a></h3>
+            <p class="meta">{label}</p>
+            <p>{text}</p>
+          </li>
+        ))}
       </ul>
     </section>
   )}

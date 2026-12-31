@@ -43,9 +43,17 @@ The Blog link, the RSS feed and "Latest posts" on Home appear with the first pub
 
 To connect a post and a video, set `relatedVideo` in the post **or** `relatedPost` in the video. One side is enough; both pages will link to each other. If one of them is a draft, no link appears until it is published.
 
+## Change the links to your newsletter or YouTube channel
+
+Edit `src/data/links.json`, here or on GitHub. Each item appears in the menu, on Home and in the footer. To add one, put a comma after the last `}` and add:
+
+```json
+{ "label": "YouTube", "title": "Channel name", "text": "What the channel covers.", "url": "https://www.youtube.com/@your-channel" }
+```
+
 ## Update the resume
 
-All resume and Home page text is in `src/data/resume.json`. Dates are `YYYY-MM`. Leave out `end` for a current role.
+The resume and the main Home page text are in `src/data/resume.json`. Dates are `YYYY-MM`. Leave out `end` for a current role.
 
 After every change, regenerate the PDF. This prints the Resume page using Google Chrome on your computer:
 
@@ -73,7 +81,7 @@ Push to `main`. GitHub Actions runs `npm run verify` and publishes the result, u
 |---|---|
 | `data does not match collection schema` | A field is missing, misspelled or has the wrong type. The message names the file and field |
 | `does not match a file in src/content/...` | `relatedVideo` or `relatedPost` names a file that does not exist |
-| `src/data/resume.json is not valid` | Fix the field it names |
+| `resume.json is not valid`, `links.json is not valid` | Fix the field it names |
 | `contains a [[TODO marker` | Fill in the missing text |
 | `broken link` | Fix the address. Internal links look like `/blog/my-post/` |
 | `The resume PDF is out of date` | Run `npm run pdf` and commit the changed files |

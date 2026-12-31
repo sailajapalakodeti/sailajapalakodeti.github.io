@@ -10,7 +10,7 @@
     { "title": "50% faster", "text": "Improved application performance by building a rolling window cache." },
     { "title": "Data from 200K devices", "text": "Developed and maintained the GPS and engine data processor for a cloud electronic logging (ELD) solution." }
   ],
-  "summary": "Software developer with 13+ years of experience designing and building high-availability, mission-critical .NET systems. Key developer on a telematics platform with more than 4 million active subscriptions, processing real-time data from hundreds of thousands of concurrent devices. Works on complex problems from initial design to final delivery, builds custom AI agents for automation, and mentors development teams.",
+  "summary": "Software developer with 15+ years of experience designing and building high-availability, mission-critical .NET systems. Key developer on a telematics platform with more than 4 million active subscriptions, processing real-time data from hundreds of thousands of concurrent devices. Works on complex problems from initial design to final delivery, builds custom AI agents for automation, and mentors development teams.",
   "experience": [
     {
       "company": "Geotab",
@@ -109,7 +109,6 @@
     { "school": "Jawaharlal Nehru Technological University", "award": "BTech, Electrical and Electronics Engineering", "years": "2001 - 2005" }
   ],
   "certifications": [
-    "AWS Certified Solutions Architect – Associate",
     "Post Graduate Program in Artificial Intelligence and Machine Learning: Business Applications",
     "Microsoft Certified Technology Specialist (MCTS)",
     "Microsoft 70-480: Programming in HTML5 with JavaScript and CSS3",

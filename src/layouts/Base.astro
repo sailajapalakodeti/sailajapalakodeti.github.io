@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { getContent } from '../lib/content';
+import { links } from '../lib/links';
 import { resume } from '../lib/resume';
 
 interface Props {
@@ -20,6 +21,7 @@ const nav = [
   { href: '/resume/', label: 'Resume' },
   ...(posts.length ? [{ href: '/blog/', label: 'Blog' }] : []),
   ...(videos.length ? [{ href: '/videos/', label: 'Videos' }] : []),
+  ...links.map(({ url, label }) => ({ href: url, label })),
 ];
 ---
 <!doctype html>
@@ -69,6 +71,7 @@ const nav = [
     <footer class="site-footer">
       <ul>
         <li><a href={resume.linkedin}>LinkedIn</a></li>
+        {links.map(({ url, label }) => <li><a href={url}>{label}</a></li>)}
         {resume.github && <li><a href={resume.github}>GitHub</a></li>}
         {posts.length > 0 && <li><a href="/rss.xml">RSS</a></li>}
       </ul>
