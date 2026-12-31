@@ -1,0 +1,118 @@
+{
+  "name": "Sailaja Palakodeti",
+  "headline": "Lead Software Developer (.NET)",
+  "location": "Greater Toronto Area, Canada",
+  "linkedin": "https://www.linkedin.com/in/sailajapalakodeti/",
+  "github": "https://github.com/sailajapalakodeti",
+  "intro": "I design and build high-availability .NET systems. At Geotab, I work on a telematics platform that supports more than 4 million active subscriptions and processes real-time data from connected devices. I also build custom AI agents and mentor developers.",
+  "highlights": [
+    { "title": "4 million+ subscriptions", "text": "Key developer on Geotab's telematics platform, which runs around the clock." },
+    { "title": "50% faster", "text": "Improved application performance by building a rolling window cache." },
+    { "title": "Data from 200K devices", "text": "Developed and maintained the GPS and engine data processor for a cloud electronic logging (ELD) solution." }
+  ],
+  "summary": "Software developer with 13+ years of experience designing and building high-availability, mission-critical .NET systems. Key developer on a telematics platform with more than 4 million active subscriptions, processing real-time data from hundreds of thousands of concurrent devices. Works on complex problems from initial design to final delivery, builds custom AI agents for automation, and mentors development teams.",
+  "experience": [
+    {
+      "company": "Geotab",
+      "roles": [
+        { "title": "Lead Software Developer", "start": "2026-09", "bullets": [] },
+        {
+          "title": "Senior Software Developer",
+          "location": "Oakville, Ontario, Canada",
+          "start": "2018-12",
+          "end": "2026-09",
+          "bullets": [
+            "Developed and maintained the GPS and engine data processor for a cloud electronic logging device (ELD) solution handling data from 200K devices.",
+            "Improved application performance by 50% by building a rolling window cache.",
+            "Built new APIs for integrators, including the ability to send and receive text messages in the Drive app.",
+            "Built features to meet FMCSA ELD compliance regulations.",
+            "Took on team lead responsibilities: daily stand-ups, sprint planning, retrospectives, estimates, user stories and resolving impediments.",
+            "Took part in design and architecture discussions to improve performance, reliability and scalability, using BigQuery for analysis.",
+            "Developed prototypes and MVPs for the product.",
+            "Refactored existing code using SOLID principles, wrote backend and front-end regression unit tests, and reviewed and tested other developers' work.",
+            "Resolved customer-facing issues, mentored new hires during onboarding and explained business logic to support staff."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Firmex",
+      "roles": [
+        {
+          "title": "Full Stack Developer",
+          "location": "Toronto, Ontario, Canada",
+          "start": "2018-03",
+          "end": "2018-11",
+          "bullets": [
+            "Worked on a virtual data room service used by over 140K companies worldwide to store files securely and carry out mergers and acquisitions.",
+            "Developed and supported secure file storage on AWS with efficient asynchronous retrieval.",
+            "Developed bulk download modules for zip files.",
+            "Reviewed code, investigated production issues with Graylog, wrote LINQPad scripts and used Jenkins for builds."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "REI Systems",
+      "roles": [
+        { "title": "Senior Software Engineer", "location": "Sterling, Virginia, USA", "start": "2015-06", "end": "2017-12", "bullets": [] },
+        {
+          "title": "Software Engineer",
+          "start": "2013-06",
+          "end": "2015-06",
+          "bullets": [
+            "Helped develop the Injury Compensation System web application in C# and .NET Framework 4.0 with SQL Server, LINQ, jQuery and WCF.",
+            "Performed unit testing, bug fixes and code reviews, and took part in requirements analysis and documentation.",
+            "Coordinated with the testing team to complete the ICS 2.0.0 and 3.0.0 releases."
+          ]
+        },
+        { "title": "Associate Software Engineer", "location": "Sterling, Virginia, USA", "start": "2011-06", "end": "2013-06", "bullets": [] }
+      ]
+    },
+    {
+      "company": "Blackwillow",
+      "roles": [
+        {
+          "title": "Software Developer Intern",
+          "location": "Nokesville, Virginia, USA",
+          "start": "2010-08",
+          "end": "2011-05",
+          "bullets": [
+            "Designed, developed and maintained a web application using C#, ASP.NET, JavaScript, AJAX and SQL Server 2005.",
+            "Applied database design and development experience as part of a cross-functional project team."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Koneru Lakshmaiah University",
+      "roles": [
+        {
+          "title": "Lecturer",
+          "start": "2006-02",
+          "end": "2006-11",
+          "bullets": ["Taught electric circuit theory to second-year students."]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    { "group": "Backend", "items": ["C#", ".NET Core", "Web API", "NServiceBus", "Message queues"] },
+    { "group": "Front end", "items": ["React", "JavaScript"] },
+    { "group": "Data", "items": ["SQL", "Redis", "BigQuery"] },
+    { "group": "Cloud", "items": ["AWS", "Docker"] },
+    { "group": "Monitoring", "items": ["Prometheus", "Grafana", "Sentry"] },
+    { "group": "Practices", "items": ["Architectural design", "AI agents", "Mentoring", "Agile Scrum"] }
+  ],
+  "education": [
+    { "school": "George Mason University", "award": "Master's, Computer Science", "years": "2009 - 2011" },
+    { "school": "Jawaharlal Nehru Technological University", "award": "BTech, Electrical and Electronics Engineering", "years": "2001 - 2005" }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect – Associate",
+    "Post Graduate Program in Artificial Intelligence and Machine Learning: Business Applications",
+    "Microsoft Certified Technology Specialist (MCTS)",
+    "Microsoft 70-480: Programming in HTML5 with JavaScript and CSS3",
+    "freeCodeCamp Full Stack Web Development Certification (2016 – 2017)"
+  ]
+}

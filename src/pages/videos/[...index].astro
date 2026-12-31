@@ -1,0 +1,37 @@
+---
+// A rest route instead of index.astro: with no published videos, no page is built at all.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import VideoPlayer from '../../components/VideoPlayer.astro';
+import { getContent, isRelated, formatDate } from '../../lib/content';
+import { resume } from '../../lib/resume';
+
+export async function getStaticPaths() {
+  const { videos } = await getContent();
+  return videos.length ? [{ params: { index: undefined } }] : [];
+}
+const { posts, videos } = await getContent();
+const items = await Promise.all(
+  videos.map(async (video) => ({
+    video,
+    posts: posts.filter((post) => isRelated(post, video)),
+    Content: (await render(video)).Content,
+  })),
+);
+---
+<Base title={`Videos | ${resume.name}`} description={`Videos by ${resume.name}.`}>
+  <h1>Videos</h1>
+  {items.map(({ video, posts, Content }) => (
+    <section id={video.id}>
+      <h2>{video.data.title}</h2>
+      <p class="meta">
+        <time datetime={video.data.date.toISOString().slice(0, 10)}>{formatDate(video.data.date)}</time>
+        {video.data.draft && <strong>Draft</strong>}
+      </p>
+      <p>{video.data.description}</p>
+      <VideoPlayer video={video} />
+      <div class="prose"><Content /></div>
+      {posts.map((post) => <p>Related article: <a href={`/blog/${post.id}/`}>{post.data.title}</a></p>)}
+    </section>
+  ))}
+</Base>

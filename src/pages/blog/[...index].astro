@@ -1,0 +1,17 @@
+---
+// A rest route instead of index.astro: with no published posts, no page is built at all.
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getContent } from '../../lib/content';
+import { resume } from '../../lib/resume';
+
+export async function getStaticPaths() {
+  const { posts } = await getContent();
+  return posts.length ? [{ params: { index: undefined } }] : [];
+}
+const { posts } = await getContent();
+---
+<Base title={`Blog | ${resume.name}`} description={`Articles by ${resume.name}.`}>
+  <h1>Blog</h1>
+  <PostList posts={posts} />
+</Base>

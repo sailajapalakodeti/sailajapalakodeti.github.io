@@ -1,0 +1,45 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import VideoPlayer from '../../components/VideoPlayer.astro';
+import { getContent, isRelated, formatDate } from '../../lib/content';
+import { resume } from '../../lib/resume';
+
+export async function getStaticPaths() {
+  const { posts, videos } = await getContent();
+  return posts.map((post) => ({
+    params: { id: post.id },
+    props: { post, videos: videos.filter((video) => isRelated(post, video)) },
+  }));
+}
+const { post, videos } = Astro.props;
+const { title, description, date, tags, draft } = post.data;
+const { Content } = await render(post);
+const isoDate = date.toISOString().slice(0, 10);
+const jsonLd = {
+  '@type': 'BlogPosting',
+  headline: title,
+  description,
+  datePublished: isoDate,
+  ...(tags.length && { keywords: tags.join(', ') }),
+  author: { '@type': 'Person', name: resume.name, url: Astro.site?.href },
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+<Base title={`${title} | ${resume.name}`} description={description} type="article" jsonLd={jsonLd}>
+  <article>
+    <header class="post-header">
+      <h1>{title}</h1>
+      <p class="meta">By {resume.name} · <time datetime={isoDate}>{formatDate(date)}</time> {draft && <strong>Draft</strong>}</p>
+      <p class="intro">{description}</p>
+      {tags.length > 0 && <ul class="tags" aria-label="Tags">{tags.map((tag) => <li>{tag}</li>)}</ul>}
+    </header>
+    <div class="prose"><Content /></div>
+    {videos.map((video) => (
+      <section>
+        <h2>Related video: <a href={`/videos/#${video.id}`}>{video.data.title}</a></h2>
+        <VideoPlayer video={video} />
+      </section>
+    ))}
+  </article>
+</Base>
